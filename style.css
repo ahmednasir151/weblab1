@@ -1,0 +1,49 @@
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      text-align: center;
+      background-color: #90e0ef;
+      padding: 10px;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #03045e;
+      font-weight: bold;
+    }
+    section, article, footer {
+      background-color: white;
+      margin: 20px auto;
+      padding: 15px;
+      max-width: 600px;
+      border-radius: 5px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #0077b6;
+    }
+    h3 {
+      color: #34495e;
+      margin-bottom: 8px;
+      font-size: 1.2em;
+    }
+    .education-info {
+      color: #7f8c8d;
+      font-style: italic;
+      margin-bottom: 12px;
+    }
+    footer {
+      text-align: center;
+      font-size: 14px;
+      background-color: #90e0ef;
+    }
